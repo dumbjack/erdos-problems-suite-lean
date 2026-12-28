@@ -1,0 +1,89 @@
+version: v0.4
+project:
+  name: Erdos Problems Suite (8 Theorems in Combinatorics, Ramsey Theory & Number Theory) in Lean 4
+  description: "Unified modular Lean 4 / Mathlib formalization proving eight research-level
+    solved Erdős problems (#265, #542, #552, #596, #827, #832, #1014, #1192) in
+    Ramsey theory, hypergraph coloring, discrete geometry, and additive/multiplicative number theory."
+  authors:
+  - 洪浩淼 (Hong Haomiao)
+  license: Apache-2.0
+  responsible_maintainers:
+  - 洪浩淼 (Hong Haomiao)
+classification:
+  arxiv:
+  - math.CO
+  - math.NT
+  msc2020:
+  - 05D10
+  - 05C55
+  - 11B75
+sources:
+- title: Erdős Problems (erdosproblems.com)
+  location: https://www.erdosproblems.com/
+  type: other
+  relationship: formalizes
+  note: Problems #265 (Kovač–Tao doubly exponential rational pair sequence), #542 (Schinzel–Szekeres log-power bound), #552 (Parsons R(C4, S_{q^2+1})), #596 (Folkman/Nešetřil–Rödl finite Ramsey), #827 (Martínez–Roldán-Pensado n_4 <= 9), #832 (Alon hypergraph chromatic-number disproof), #1014 (R(k, l+1)/R(k, l) upper bound), and #1192 (Erdős–Rényi additive energy sets).
+- title: google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/{265,542,552,596,827,832,1014,1192}.lean)
+  location: https://github.com/google-deepmind/formal-conjectures/tree/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems
+  type: other
+  relationship: adapts
+  note: "Target statements adapted verbatim from upstream commit da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b."
+related_formalizations:
+- id: https://github.com/google-deepmind/formal-conjectures/tree/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems
+  relationship: adapts
+  note: Consolidates eight individual dumbjack formalizations from ErdosProblems/{265,542,552,596,827,832,1014,1192}.lean.
+status:
+  scope: Unified modular Lean 4 formalization by Gemini Neon of eight solved Erdős problems (0 sorry in Solution.lean and all ErdosSuite/*.lean proof modules; Challenge.lean intentionally retains the sorry placeholders for comparator statement verification).
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+build:
+  lean_toolchain: leanprover/lean4:v4.36.0
+  mathlib_rev: fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+  command: lake build Challenge Solution
+automation:
+  methods:
+  - method: agent
+    models:
+    - Gemini Neon
+    framework: Lean 4 proof development
+    tool_setup: Lean 4, Mathlib and Lake
+  notes: Hong Haomiao (@dumbjack) directed the project, established the research selection
+    criteria and maintains the repository. Gemini Neon generated and refined the Lean
+    formalization. The proof was mechanically checked using Lean 4 and Mathlib. No
+    independent human review of the mathematical proof is claimed.
+review:
+  status: agent-reviewed
+  notes: Mechanically checked via Lake build, standalone lean -o re-compilation, axiom
+    checks, and pp.all parity checks. No independent human review of the mathematical
+    proof is claimed.
+alignment:
+  namespace: ErdosSuite
+  statements:
+  - name: Erdos265.erdos_265.variants.super_exponential
+    status: exact
+    note: Exact match verified against FormalConjectures/ErdosProblems/265.lean.
+  - name: Erdos542.erdos_542.variants.log_power
+    status: exact
+    note: Exact match verified against FormalConjectures/ErdosProblems/542.lean.
+  - name: Erdos552.erdos_552.variants.parsons_prime_power_sq_succ
+    status: exact
+    note: Exact match verified against FormalConjectures/ErdosProblems/552.lean.
+  - name: Erdos596.erdos_596.variants.K4_K3_finite_ramsey
+    status: exact
+    note: Exact match verified against FormalConjectures/ErdosProblems/596.lean.
+  - name: Erdos827.erdos_827.variants.n_four_le
+    status: exact
+    note: Exact match verified against FormalConjectures/ErdosProblems/827.lean.
+  - name: Erdos832.erdos_832
+    status: exact
+    note: Exact match verified against FormalConjectures/ErdosProblems/832.lean.
+  - name: Erdos1014.erdos_1014.variants.upper_bound
+    status: exact
+    note: Exact match verified against FormalConjectures/ErdosProblems/1014.lean.
+  - name: Erdos1192.erdos_1192.variants.renyi
+    status: exact
+    note: Exact match verified against FormalConjectures/ErdosProblems/1192.lean.

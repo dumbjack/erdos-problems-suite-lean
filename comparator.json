@@ -1,0 +1,41 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Erdos265.erdos_265.variants.super_exponential",
+    "Erdos596.erdos_596.variants.K4_K3_finite_ramsey",
+    "Erdos1014.erdos_1014.variants.upper_bound",
+    "Erdos552.erdos_552.variants.parsons_prime_power_sq_succ",
+    "Erdos1192.erdos_1192.variants.renyi",
+    "Erdos832.erdos_832",
+    "Erdos542.erdos_542.variants.log_power",
+    "Erdos827.erdos_827.variants.n_four_le"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false,
+  "definition_names": [
+    "Erdos265.IsRationalPairSequence",
+    "SimpleGraph.IsEdgeColouring",
+    "SimpleGraph.HasFiniteRamseyProperty",
+    "SimpleGraph.graphRamsey",
+    "SimpleGraph.classicalRamsey",
+    "Erdos1192.f_r",
+    "Finset.IsUniform",
+    "Finset.IsProperHypergraphColoring",
+    "Finset.HypergraphColorable",
+    "Finset.HasHypergraphChromaticNumber",
+    "Erdos542.IsLcmFree",
+    "Erdos542.uncovered",
+    "Set.Triplewise",
+    "EuclideanGeometry.NonTrilinear",
+    "EuclideanGeometry.NoFourConcyclic",
+    "EuclideanGeometry.InGeneralPosition",
+    "Erdos827.OnCircleOfRadius",
+    "Erdos827.HasDistinctCircumradii",
+    "Erdos827.n"
+  ]
+}
