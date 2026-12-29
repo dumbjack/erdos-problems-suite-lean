@@ -22,7 +22,7 @@ sources:
   location: https://www.erdosproblems.com/
   type: other
   relationship: background
-  note: Problem collection source for Erdős Problems #265, #542, #552, #596, #827, #832, #1014, and #1192.
+  note: "Problem collection source for Erdős Problems #265, #542, #552, #596, #827, #832, #1014, and #1192."
 - title: google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/{265,542,552,596,827,832,1014,1192}.lean)
   location: https://github.com/google-deepmind/formal-conjectures/tree/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems
   type: other
@@ -43,7 +43,7 @@ sources:
   location: Monographies de L'Enseignement Mathématique 28, Université de Genève (1980)
   type: book
   relationship: background
-  note: Original problem source for Erdős #265.
+  note: "Original problem source for Erdős #265."
 - title: Sur un problème de M. Paul Erdős
   authors:
   - Andrzej Schinzel
@@ -73,7 +73,7 @@ sources:
   location: https://doi.org/10.1137/0118004
   type: paper
   relationship: background
-  note: Published in SIAM Journal on Applied Mathematics 18(1) (1970), 19-24. Original 2-color (K_4, K_3) Ramsey graph theorem (Erdős #596).
+  note: "Published in SIAM Journal on Applied Mathematics 18(1) (1970), 19-24. Original 2-color (K_4, K_3) Ramsey graph theorem (Erdős #596)."
 - title: Points defining triangles with distinct circumradii
   authors:
   - Leonardo Martínez
@@ -88,7 +88,7 @@ sources:
   location: https://doi.org/10.1007/BF02582966
   type: paper
   relationship: independently-proves
-  note: Published in Graphs and Combinatorics 1(1) (1985), 387-389. Original disproof of Erdős #832 for r >= 4; ErdosSuite/Erdos832.lean gives a self-contained elementary 4-uniform bipartition-and-matrix counterexample family (giraudH) for r = 4 and all k >= 4.
+  note: "Published in Graphs and Combinatorics 1(1) (1985), 387-389. Original disproof of Erdős #832 for r >= 4; ErdosSuite/Erdos832.lean gives a self-contained elementary 4-uniform bipartition-and-matrix counterexample family (giraudH) for r = 4 and all k >= 4."
 - title: On the ratio of R(k, l) and R(k, l+1)
   authors:
   - OpenAI
@@ -102,7 +102,7 @@ sources:
   location: Combinatorial Mathematics and its Applications (Oxford, 1969), Academic Press (1971), pp. 97-109
   type: paper
   relationship: background
-  note: Original problem source for Erdős #1014.
+  note: "Original problem source for Erdős #1014."
 - title: Additive properties of random sequences of positive integers
   authors:
   - Paul Erdős
@@ -110,7 +110,7 @@ sources:
   location: https://doi.org/10.4064/AA-6-1-83-110
   type: paper
   relationship: independently-proves
-  note: Published in Acta Arithmetica 6(1) (1960), 83-110. Original probabilistic proof of Erdős #1192; ErdosSuite/Erdos1192.lean proves the same theorem deterministically via a block-energy construction.
+  note: "Published in Acta Arithmetica 6(1) (1960), 83-110. Original probabilistic proof of Erdős #1192; ErdosSuite/Erdos1192.lean proves the same theorem deterministically via a block-energy construction."
 related_formalizations:
 - id: https://github.com/google-deepmind/formal-conjectures/tree/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems
   relationship: adapts
@@ -141,13 +141,13 @@ related_formalizations:
   note: Original standalone formalization of Erdos1192.erdos_1192.variants.renyi by Hong Haomiao (@dumbjack, Apache-2.0); proof code reused directly in ErdosSuite/Erdos1192.lean.
 - id: PALOMAR-2026-12-21-000012
   relationship: related
-  note: Third-party Palomar entry proving the stronger kovac_tao variant of Erdős #265; this suite proves the distinct super_exponential variant.
+  note: "Third-party Palomar entry proving the stronger kovac_tao variant of Erdős #265; this suite proves the distinct super_exponential variant."
 - id: PALOMAR-2026-12-21-000119
   relationship: related
-  note: Independent third-party Palomar entry on Erdős #552; this suite provides an independent formalization of parsons_prime_power_sq_succ including a complete q = 5 upper-bound proof.
+  note: "Independent third-party Palomar entry on Erdős #552; this suite provides an independent formalization of parsons_prime_power_sq_succ including a complete q = 5 upper-bound proof."
 - id: https://github.com/plby/lean-proofs/blob/main/src/v4.29.1/ErdosProblems/Erdos1014.lean
   relationship: related
-  note: Third-party Lean formalization of the main limit of Erdős #1014 (does not prove the quantitative upper_bound variant formalized here).
+  note: "Third-party Lean formalization of the main limit of Erdős #1014 (does not prove the quantitative upper_bound variant formalized here)."
 status:
   scope: Unified modular Lean 4 formalization of eight solved Erdős problems (0 sorry in Solution.lean and all ErdosSuite/*.lean proof modules; Challenge.lean intentionally retains sorry placeholders for Palomar comparator statement verification).
   sorry_count: 0
