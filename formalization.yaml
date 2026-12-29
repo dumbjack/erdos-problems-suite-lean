@@ -21,19 +21,135 @@ sources:
 - title: Erdős Problems (erdosproblems.com)
   location: https://www.erdosproblems.com/
   type: other
-  relationship: formalizes
-  note: Problems #265 (Kovač–Tao doubly exponential rational pair sequence), #542 (Schinzel–Szekeres log-power bound), #552 (Parsons R(C4, S_{q^2+1})), #596 (Folkman/Nešetřil–Rödl finite Ramsey), #827 (Martínez–Roldán-Pensado n_4 <= 9), #832 (Alon hypergraph chromatic-number disproof), #1014 (R(k, l+1)/R(k, l) upper bound), and #1192 (Erdős–Rényi additive energy sets).
+  relationship: background
+  note: Problem collection source for Erdős Problems #265, #542, #552, #596, #827, #832, #1014, and #1192.
 - title: google-deepmind/formal-conjectures (FormalConjectures/ErdosProblems/{265,542,552,596,827,832,1014,1192}.lean)
   location: https://github.com/google-deepmind/formal-conjectures/tree/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems
   type: other
   relationship: adapts
-  note: "Target statements adapted verbatim from upstream commit da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b."
+  note: Target Lean statements and definitions adapted verbatim from upstream commit da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b (Apache-2.0).
+- title: On several irrationality problems for Ahmes series
+  authors:
+  - Vjekoslav Kovač
+  - Terence Tao
+  location: https://arxiv.org/abs/2406.17593
+  type: paper
+  relationship: formalizes
+  note: Actual proof method formalized in ErdosSuite/Erdos265.lean for Erdos265.erdos_265.variants.super_exponential (doubly exponential sequence with rational reciprocal sums).
+- title: Old and new problems and results in combinatorial number theory
+  authors:
+  - Paul Erdős
+  - Ronald L. Graham
+  location: Monographies de L'Enseignement Mathématique 28, Université de Genève (1980)
+  type: book
+  relationship: background
+  note: Original problem source for Erdős #265.
+- title: Sur un problème de M. Paul Erdős
+  authors:
+  - Andrzej Schinzel
+  - George Szekeres
+  location: Acta Scientiarum Mathematicarum (Szeged) 20 (1959), 221-229
+  type: paper
+  relationship: formalizes
+  note: Actual proof formalized in ErdosSuite/Erdos542.lean for Erdos542.erdos_542.variants.log_power (explicit c = 1/20, proved for all sufficiently large n and specialized to the upstream frequently-atTop target).
+- title: Ramsey graphs and block designs. I
+  authors:
+  - T. D. Parsons
+  location: https://doi.org/10.1090/S0002-9947-1975-0396317-X
+  type: paper
+  relationship: formalizes
+  note: Published in Transactions of the American Mathematical Society 209 (1975), 33-44. Actual proof (Theorem 1) formalized in ErdosSuite/Erdos552.lean for Erdos552.erdos_552.variants.parsons_prime_power_sq_succ, with a self-contained completion of the q = 5 upper-bound case omitted in the paper.
+- title: The Ramsey property for graphs with forbidden complete subgraphs
+  authors:
+  - Jaroslav Nešetřil
+  - Vojtěch Rödl
+  location: https://doi.org/10.1016/0095-8956(76)90015-0
+  type: paper
+  relationship: formalizes
+  note: Published in Journal of Combinatorial Theory, Series B 20(3) (1976), 243-249. Partite amalgamation proof formalized in ErdosSuite/Erdos596.lean for Erdos596.erdos_596.variants.K4_K3_finite_ramsey (all n >= 1 colors).
+- title: Graphs with monochromatic complete subgraphs in every edge coloring
+  authors:
+  - Jon Folkman
+  location: https://doi.org/10.1137/0118004
+  type: paper
+  relationship: background
+  note: Published in SIAM Journal on Applied Mathematics 18(1) (1970), 19-24. Original 2-color (K_4, K_3) Ramsey graph theorem (Erdős #596).
+- title: Points defining triangles with distinct circumradii
+  authors:
+  - Leonardo Martínez
+  - Edgardo Roldán-Pensado
+  location: https://arxiv.org/abs/1402.6276
+  type: paper
+  relationship: formalizes
+  note: Published in Acta Mathematica Hungarica 145 (2015), 136-141. Actual proof (Theorem 1.2) formalized in ErdosSuite/Erdos827.lean for Erdos827.erdos_827.variants.n_four_le (n_4 <= 9).
+- title: Hypergraphs with high chromatic number
+  authors:
+  - Noga Alon
+  location: https://doi.org/10.1007/BF02582966
+  type: paper
+  relationship: independently-proves
+  note: Published in Graphs and Combinatorics 1(1) (1985), 387-389. Original disproof of Erdős #832 for r >= 4; ErdosSuite/Erdos832.lean gives a self-contained elementary 4-uniform bipartition-and-matrix counterexample family (giraudH) for r = 4 and all k >= 4.
+- title: On the ratio of R(k, l) and R(k, l+1)
+  authors:
+  - OpenAI
+  location: https://cdn.openai.com/pdf/6dc7175d-d9e7-4b8d-96b8-48fe5798cd5b/Ramsey.pdf
+  type: other
+  relationship: formalizes
+  note: Actual proof method formalized in ErdosSuite/Erdos1014.lean for Erdos1014.erdos_1014.variants.upper_bound (explicit c = 1/4).
+- title: On some extremal problems on r-graphs
+  authors:
+  - Paul Erdős
+  location: Combinatorial Mathematics and its Applications (Oxford, 1969), Academic Press (1971), pp. 97-109
+  type: paper
+  relationship: background
+  note: Original problem source for Erdős #1014.
+- title: Additive properties of random sequences of positive integers
+  authors:
+  - Paul Erdős
+  - Alfréd Rényi
+  location: https://doi.org/10.4064/AA-6-1-83-110
+  type: paper
+  relationship: independently-proves
+  note: Published in Acta Arithmetica 6(1) (1960), 83-110. Original probabilistic proof of Erdős #1192; ErdosSuite/Erdos1192.lean proves the same theorem deterministically via a block-energy construction.
 related_formalizations:
 - id: https://github.com/google-deepmind/formal-conjectures/tree/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems
   relationship: adapts
-  note: Consolidates eight individual dumbjack formalizations from ErdosProblems/{265,542,552,596,827,832,1014,1192}.lean.
+  note: Upstream problem statements and definitions adapted verbatim (Apache-2.0).
+- id: https://github.com/dumbjack/erdos-265-super-exponential-lean/tree/d4c9ccfe7b08a60b82f3bf6da4318523d48c90ac
+  relationship: supersedes
+  note: Original standalone formalization of Erdos265.erdos_265.variants.super_exponential by Hong Haomiao (@dumbjack, Apache-2.0); proof code reused directly in ErdosSuite/Erdos265.lean.
+- id: https://github.com/dumbjack/erdos-542-log-power-lean/tree/9726b30f458d4e5d03602f471a97825e26e16dec
+  relationship: supersedes
+  note: Original standalone formalization of Erdos542.erdos_542.variants.log_power by Hong Haomiao (@dumbjack, Apache-2.0); proof code reused directly in ErdosSuite/Erdos542.lean.
+- id: https://github.com/dumbjack/erdos-552-parsons-prime-power-sq-succ-lean/tree/528c6304db9c6a0d369ebfd058b77da700635f75
+  relationship: supersedes
+  note: Original standalone formalization of Erdos552.erdos_552.variants.parsons_prime_power_sq_succ by Hong Haomiao (@dumbjack, Apache-2.0); proof code reused directly in ErdosSuite/Erdos552.lean with shared graphRamsey in ErdosSuite/Common.lean.
+- id: https://github.com/dumbjack/erdos-596-k4-k3-finite-ramsey-lean/tree/bdee5941f3fb242dda4f9920d34d4fa529d14678
+  relationship: supersedes
+  note: Original standalone formalization of Erdos596.erdos_596.variants.K4_K3_finite_ramsey by Hong Haomiao (@dumbjack, Apache-2.0); proof code reused directly in ErdosSuite/Erdos596.lean.
+- id: https://github.com/dumbjack/erdos-827-n-four-le-lean/tree/4b4278b3d2a5d2eed63a372fff2ae4643ad87b1c
+  relationship: supersedes
+  note: Original standalone formalization of Erdos827.erdos_827.variants.n_four_le by Hong Haomiao (@dumbjack, Apache-2.0); proof code reused directly in ErdosSuite/Erdos827.lean.
+- id: https://github.com/dumbjack/erdos-832-lean/tree/4cd4a1bb12ace291bca7ccfa78a495cc48651730
+  relationship: supersedes
+  note: Original standalone formalization of Erdos832.erdos_832 by Hong Haomiao (@dumbjack, Apache-2.0); proof code reused directly in ErdosSuite/Erdos832.lean.
+- id: https://github.com/dumbjack/erdos-1014-upper-bound-lean/tree/41c1f8b6614e8d5647a4fec492cbd62913f153ff
+  relationship: supersedes
+  note: Original standalone formalization of Erdos1014.erdos_1014.variants.upper_bound by Hong Haomiao (@dumbjack, Apache-2.0); proof code reused directly in ErdosSuite/Erdos1014.lean with shared graphRamsey in ErdosSuite/Common.lean.
+- id: https://github.com/dumbjack/erdos-1192-renyi-lean/tree/80982c610f8dd0a1cd2ccfa2095866478fa492ae
+  relationship: supersedes
+  note: Original standalone formalization of Erdos1192.erdos_1192.variants.renyi by Hong Haomiao (@dumbjack, Apache-2.0); proof code reused directly in ErdosSuite/Erdos1192.lean.
+- id: PALOMAR-2026-12-21-000012
+  relationship: related
+  note: Third-party Palomar entry proving the stronger kovac_tao variant of Erdős #265; this suite proves the distinct super_exponential variant.
+- id: PALOMAR-2026-12-21-000119
+  relationship: related
+  note: Independent third-party Palomar entry on Erdős #552; this suite provides an independent formalization of parsons_prime_power_sq_succ including a complete q = 5 upper-bound proof.
+- id: https://github.com/plby/lean-proofs/blob/main/src/v4.29.1/ErdosProblems/Erdos1014.lean
+  relationship: related
+  note: Third-party Lean formalization of the main limit of Erdős #1014 (does not prove the quantitative upper_bound variant formalized here).
 status:
-  scope: Unified modular Lean 4 formalization by Gemini Neon of eight solved Erdős problems (0 sorry in Solution.lean and all ErdosSuite/*.lean proof modules; Challenge.lean intentionally retains the sorry placeholders for comparator statement verification).
+  scope: Unified modular Lean 4 formalization of eight solved Erdős problems (0 sorry in Solution.lean and all ErdosSuite/*.lean proof modules; Challenge.lean intentionally retains sorry placeholders for Palomar comparator statement verification).
   sorry_count: 0
   sorry_in_definitions: 0
   axioms:
@@ -51,10 +167,11 @@ automation:
     - Gemini Neon
     framework: Lean 4 proof development
     tool_setup: Lean 4, Mathlib and Lake
-  notes: Hong Haomiao (@dumbjack) directed the project, established the research selection
-    criteria and maintains the repository. Gemini Neon generated and refined the Lean
-    formalization. The proof was mechanically checked using Lean 4 and Mathlib. No
-    independent human review of the mathematical proof is claimed.
+  notes: Hong Haomiao directed the project, established the research selection criteria,
+    coordinated the AI-assisted workflow, and maintains the repository. Gemini Neon
+    generated and refined the Lean formalization and assisted with verification under
+    human direction. The proof was mechanically checked using Lean 4 and Mathlib.
+    No independent human review of the mathematical proof is claimed.
 review:
   status: agent-reviewed
   notes: Mechanically checked via Lake build, standalone lean -o re-compilation, axiom
